@@ -7,7 +7,7 @@ Multiplayer/Network
 Astroids
 
 ### Done:
-[Engine](https://github.com/exeetor/Spacearium/wiki/Engine)
+[Engines](https://github.com/exeetor/Spacearium/wiki/Engines)
 
 ### Things to do for advanced prototype:
-[Hullpoint](https://github.com/exeetor/Spacearium/wiki/Hullpoint)
+[Hullpoints](https://github.com/exeetor/Spacearium/wiki/Hullpoints)
