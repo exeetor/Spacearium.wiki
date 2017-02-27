@@ -2,7 +2,7 @@ Welcome to the Spacearium wiki!
 
 ### # Stuff to do to get smal prototype up:
 Basics for:
-Weapons
+[Weapons](https://github.com/exeetor/Spacearium/wiki/Weapons)
 Multiplayer/Network
 Astroids
 
