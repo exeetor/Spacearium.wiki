@@ -4,21 +4,17 @@ Big weapons should be able to have a button to stop the ship from turning toward
 Turrets fire withing an angle from its position.
 
 
-Ideas:
-SteamPunk weapons:
+## Ideas:
+### SteamPunk weapons:
+* Blunderbuss turret (lowtier spread)
+* Pnumatic Bolt Thrower (Low tier range)
+* Lightning Turret (mid tier spread)
+* Railgun (high tier range)
 
-Blunderbuss turret (lowtier spread)
+### Rocket Turrets:
+* Single Rockets(one shot low tier)
+* LRM 5 to 20 (racks of rockets, reloadable fires all at one shot)
 
-Pnumatic Bolt Thrower (Low tier range)
-
-Lightning Turret (mid tier spread)
-
-Railgun (high tier range)
-
-Rocket Turrets:
-Single Rockets(one shot low tier)
-LRM 5 to 20 (racks of rockets, reloadable fires all at one shot)
-
-different types of rockets:
-Aluminium (fast reload)
-Tungsten (deals high direct-hit damage)
+### different types of rockets:
+* Aluminium (fast reload)
+* Tungsten (deals high direct-hit damage)
