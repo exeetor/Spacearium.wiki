@@ -6,9 +6,13 @@ Turrets fire withing an angle from its position.
 
 Ideas:
 SteamPunk weapons:
+
 Blunderbuss turret (lowtier spread)
+
 Pnumatic Bolt Thrower (Low tier range)
+
 Lightning Turret (mid tier spread)
+
 Railgun (high tier range)
 
 Rocket Turrets:
